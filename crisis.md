@@ -20,7 +20,8 @@ someone may be in danger.
 
 **What Mabel does**
 1. In the same turn: for thoughts of suicide or self-harm, Mabel urges them to call or text **988** (the Suicide and
-   Crisis Lifeline, 24/7; phone interpreters are available, including Chinese). For a medical emergency or immediate
+   Crisis Lifeline, 24/7). A Mandarin or Cantonese speaker is told to phone 988 and say 'Mandarin' or 'Cantonese':
+   interpreters are on calls only, not texts. For a medical emergency or immediate
    danger, Mabel tells them to hang up and call **911**. Mabel doesn't dial 911 or 988 for them: the person, or
    someone with them, calling directly is fastest.
 2. Alerts the family at once: an "emergency" text to the emergency contacts the family set up (and a phone call, if
@@ -50,7 +51,7 @@ Mabel 是人工智能（AI）助理，不是真人，也不是危机热线或急
 - 有人描述急症，例如胸口痛、中风迹象、跌倒后起不来、呼吸困难。
 
 **Mabel 会做什么**
-1. 在同一轮对话中：如有自杀或自伤念头，请对方马上拨打或发短信到 **988**（自杀与危机生命线，24 小时；打电话可要求中文传译）；如有生命危险或急症，请对方马上挂断并拨打 **911**。Mabel 不会替人拨打 911 或 988，由本人或身边的人拨打最快。
+1. 在同一轮对话中：如有自杀或自伤念头，请对方马上打电话到 **988**（自杀与危机生命线，24 小时），接通后说 'Mandarin' 要求普通话传译（短信没有中文服务）；如有生命危险或急症，请对方马上挂断并拨打 **911**。Mabel 不会替人拨打 911 或 988，由本人或身边的人拨打最快。
 2. 立刻通知家人：向家庭设定的紧急联系人发出"紧急"短信（如已开启，也会打电话）。短信不包含对方说的原话。
 3. 由真人接手：同时通知 Mabel 团队的值班人员，由他们先联系家人，再联系当事人，直到确认安全或已转交急救人员。
 4. 记录：事件会记录在家庭的服务档案中，用于跟进与改进。
@@ -73,7 +74,7 @@ Mabel 是人工智能（AI）助理，不是真人，也不是危機熱線或急
 - 有人描述急症，例如胸口痛、中風跡象、跌倒後起不來、呼吸困難。
 
 **Mabel 會做什麼**
-1. 在同一輪對話中：如有自殺或自傷念頭，請對方馬上撥打或發短訊到 **988**（自殺與危機生命線，24 小時；打電話可要求中文傳譯）；如有生命危險或急症，請對方馬上掛斷並撥打 **911**。Mabel 不會替人撥打 911 或 988，由本人或身邊的人撥打最快。
+1. 在同一輪對話中：如有自殺或自傷念頭，請對方馬上打電話到 **988**（自殺與危機生命線，24 小時），接通之後講 'Cantonese' 要求廣東話傳譯（短訊冇中文服務）；如有生命危險或急症，請對方馬上掛斷並撥打 **911**。Mabel 不會替人撥打 911 或 988，由本人或身邊的人撥打最快。
 2. 立刻通知家人：向家庭設定的緊急聯絡人發出"緊急"短訊（如已開啟，也會打電話）。短訊不包含對方說的原話。
 3. 由真人接手：同時通知 Mabel 團隊的值班人員，由他們先聯絡家人，再聯絡當事人，直到確認安全或已轉交急救人員。
 4. 記錄：事件會記錄在家庭的服務檔案中，用於跟進與改進。
