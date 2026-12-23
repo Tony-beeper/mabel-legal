@@ -5,7 +5,7 @@ en:
   other: {label: "中文", href: "/zh", lang: "zh-Hans"}
   nav: {call: "Sample call", services: "What it does", price: "Price", contact: "Contact"}
   hero:
-    h1: ["You're at work.", "Mom needs something.", "She calls Mabel."]
+    h1: ["You're at work.", "Mom needs something.", "Mabel picks up."]
     lead: "Mabel is an AI assistant your parent reaches with a normal phone call, in Mandarin, Cantonese or English. It sets reminders, takes errands and keeps the family posted."
   hero_english_calls:
     h1: ["Mom speaks Chinese.", "The office speaks English.", "Mabel makes the call."]
@@ -105,7 +105,7 @@ zh:
   other: {label: "English", href: "/", lang: "en"}
   nav: {call: "听通话", services: "能帮什么", price: "价格", contact: "联系"}
   hero:
-    h1: ["你在上班。", "妈妈有事。", "她打给 Mabel。"]
+    h1: ["你在上班。", "妈妈有事。", "有 Mabel 接。"]
     lead: "Mabel 是 AI 助理。爸妈用普通话、粤语或英语打个电话就行：设提醒，交代要办的事。办到哪一步，家人都看得到。"
   hero_english_calls:
     h1: ["妈妈说中文。", "对方说英文。", "Mabel 来打。"]
