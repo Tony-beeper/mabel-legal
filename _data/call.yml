@@ -1,0 +1,29 @@
+# The sample call. A made-up family; the voices are computer-made. Lines follow what Mabel's phone line does today:
+# it says it's an AI, reads each request back, and hands the refill to a person.
+# t: when the line starts in the recording, in seconds.
+zh:
+  file: call-zh.mp3
+  seconds: 47
+  lines:
+    - {t: 0, who: mabel, zh: "王阿姨您好，我是 AI 助理 Mabel，通话会转成文字。有什么事？", en: "Hello Mrs. Wang, I'm Mabel, an AI assistant. This call is transcribed. What do you need?"}
+    - {t: 7.95, who: mom, zh: "我的血压药快吃完了，只剩三天的。", en: "My blood pressure pills are running out. Only three days left."}
+    - {t: 12.86, who: mabel, zh: "好的，我请团队跟您平时那家药房续药。对吗？", en: "Okay, I'll ask the team to refill them at your usual pharmacy. Is that right?"}
+    - {t: 18.13, who: mom, zh: "对，就是那家。", en: "Yes, that one."}
+    - {t: 20.29, who: mabel, zh: "已经交给团队了，现在还没办好。明天中午之前，会有真人打电话跟您确认。", en: "It's with the team now. It isn't done yet. A person will call you by noon tomorrow to confirm."}
+    - {t: 29.92, who: mom, zh: "好。还有，星期四要看医生，早上八点提醒我。", en: "Good. And I see the doctor on Thursday. Remind me at eight in the morning."}
+    - {t: 35.64, who: mabel, zh: "星期四早上八点，提醒您看医生，对吗？", en: "Thursday at eight in the morning, a reminder about the doctor. Is that right?"}
+    - {t: 41.28, who: mom, zh: "对，谢谢你啊。", en: "Yes, thank you."}
+    - {t: 43.37, who: mabel, zh: "设好了。有事随时打给我，再见。", en: "It's set. Call me any time. Goodbye."}
+en:
+  file: call-en.mp3
+  seconds: 38
+  lines:
+    - {t: 0, who: mabel, en: "Hi Mrs. Lee, it's Mabel, your AI assistant. This call is transcribed. What do you need?", zh: "李阿姨您好，我是 AI 助理 Mabel，通话会转成文字。有什么事？"}
+    - {t: 5.64, who: mom, en: "My blood pressure pills are running out. I have three days left.", zh: "我的血压药快吃完了，只剩三天的。"}
+    - {t: 10.48, who: mabel, en: "Okay. I will ask our team to refill them at your usual pharmacy. Is that right?", zh: "好的，我请团队跟您平时那家药房续药。对吗？"}
+    - {t: 15.56, who: mom, en: "Yes, that one.", zh: "对，就是那家。"}
+    - {t: 17.18, who: mabel, en: "I've passed it to the team. It is not done yet. A person will call you by noon tomorrow to confirm.", zh: "已经交给团队了，现在还没办好。明天中午之前，会有真人打电话跟您确认。"}
+    - {t: 23.34, who: mom, en: "Good. And I see the doctor on Thursday. Remind me at eight in the morning.", zh: "好。还有，星期四要看医生，早上八点提醒我。"}
+    - {t: 28.63, who: mabel, en: "Thursday at eight in the morning, a reminder about your doctor visit. Is that right?", zh: "星期四早上八点，提醒您看医生，对吗？"}
+    - {t: 33.71, who: mom, en: "Yes. Thank you, dear.", zh: "对，谢谢你啊。"}
+    - {t: 35.6, who: mabel, en: "It's set. Call me any time. Goodbye.", zh: "设好了。有事随时打给我，再见。"}

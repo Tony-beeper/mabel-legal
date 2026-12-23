@@ -1,0 +1,201 @@
+# All words on the home page, English and Chinese. Every claim here must be true on the day it's published.
+en:
+  title: "Mabel: a phone assistant for your parents"
+  description: "Your parent makes a normal phone call, in Mandarin, Cantonese or English. Mabel, an AI assistant backed by real people, sets reminders, takes errands and tells the family."
+  other: {label: "中文", href: "/zh", lang: "zh-Hans"}
+  nav: {call: "Sample call", services: "What it does", price: "Price", contact: "Contact"}
+  hero:
+    h1: ["You're at work.", "Mom needs something.", "She calls Mabel."]
+    lead: "Mabel is an AI assistant your parent reaches with a normal phone call, in Mandarin, Cantonese or English. It sets reminders, takes errands and keeps the family posted."
+  hero_english_calls:
+    h1: ["Mom speaks Chinese.", "The office speaks English.", "Mabel makes the call."]
+    lead: "Your parent tells Mabel what they need, in Mandarin or Cantonese. Mabel calls the office in English and tells your parent the answer."
+  start: "Set up for a parent"
+  listen: "Hear a sample call"
+  hero_price: "First month free, then $%m a month. No app for your parent to learn."
+  backed: "Real people back it up."
+  call:
+    title: "Listen to a call"
+    note: "A made-up family, with computer-made voices. On the phone, Mabel sounds different."
+    zh: "In Mandarin"
+    en: "In English"
+    play: "Play"
+    pause: "Pause"
+    seconds: "seconds"
+    mabel: "Mabel"
+    mom: "Mom"
+    transcript: "Words of the call"
+  family:
+    h2: "No more asking who's handling it"
+    p: "After that call, the family sees what your parent asked for, who has it, and what isn't done yet. Add your brother or sister, so it isn't always you."
+    privacy: "Your parent chooses who sees health details."
+    who: "Mrs. Wang"
+    sample: "Example"
+    items:
+      - {state: done, b: "Doctor visit: reminder set", s: "Thursday, 8:00 AM"}
+      - {state: wait, b: "Blood pressure refill: not done yet", s: "With our team. A person calls Mom by noon tomorrow."}
+    people_label: "Who sees this"
+    people: [{i: "Y", n: "You"}, {i: "A", n: "Amy, your sister"}, {i: "K", n: "Kevin, your brother"}]
+    share_h: "Is it always one of you?"
+    share: "Send this to your brother or sister"
+    share_text: "Look at this for Mom and Dad: they call, and we can all see what's being done."
+    copied: "Link copied. Paste it in the family chat."
+  services:
+    h2: "What Mabel helps with"
+    self_h: "Mabel does it"
+    self:
+      - {b: "Reminders", s: "Medicines, appointments, or anything your parent asks to be reminded of. Mabel can call at the time they choose, between 8 AM and 9 PM."}
+      - {b: "Services and benefits", s: "Finds programs your parent may qualify for. Each agency decides."}
+      - {b: "Safety alerts", s: "Tells the family when your parent describes an emergency."}
+    team_h: "Mabel takes it down, and a person on our team gets it done"
+    team:
+      - {b: "Appointments", s: "Calling the doctor's office in English to book or change a visit."}
+      - {b: "Prescriptions", s: "Refills and other pharmacy errands."}
+      - {b: "Rides", s: "Arranged within the spending limit your family sets, once you've chosen how rides are paid."}
+    after: "If something can't be done, Mabel says so."
+  steps:
+    h2: "How to start"
+    online: {b: "Sign up online", s: "Tell us about your parent: the language they speak and where they live."}  # first step once signup_url is set
+    items:
+      - {b: "Write to us", s: "Tell us what language your parent speaks and what city they live in."}
+      - {b: "Set it up together", s: "Your parent hears what Mabel is and signs a [service agreement](/agreement), then chooses who sees their health details. You set the spending limits."}
+      - {b: "Your parent calls", s: "Save Mabel's number in their phone. Any phone works, a landline too."}
+    note: "Mabel's number only works for families who have signed up."
+  safe:
+    h2: "Your parent agrees first. Your limits hold."
+    items:
+      - {b: "It says it's an AI", s: "At the start of every call. It never pretends to be a person."}
+      - {b: "It asks before it acts", s: "Mabel reads the request back and waits for a yes."}
+      - {b: "It stays within your limit", s: "Anything above the amount you set waits for your OK."}
+      - {b: "It never asks for money", s: "Or for bank card or ID numbers. If a caller does, it isn't Mabel: hang up and call family."}
+      - {b: "Private details stay private", s: "ID numbers are encrypted, and the AI can't see them. We don't sell your information."}
+      - {b: "You can check and delete", s: "Calls are transcribed and may be recorded. Recordings are kept 90 days. Ask us any time to see or delete what we hold."}
+    links: "[Privacy policy](/privacy) · [What Mabel does in a crisis](/crisis)"
+  limits:
+    h2: "What Mabel can't do"
+    offices: {b: "Call offices by itself", s: "Not yet. A person on our team makes those calls, so some errands take until the next day."}
+    items:
+      - {b: "Answer an emergency", s: "Call 911. If your parent describes one, Mabel tells them to call 911 and alerts the family. It can't dial 911 for them."}
+      - {b: "Give medical, legal or financial advice", s: "Mabel books, asks and reminds. Decisions stay with your parent and the people who treat or advise them."}
+      - {b: "Understand every dialect", s: "Mandarin, Cantonese and English work. Taishanese doesn't."}
+      - {b: "Get everything right", s: "It can mishear. That's why it reads things back, and why a person can step in."}
+  price:
+    h2: "Price"
+    free: "First month free"
+    then: "then $%m a month"
+    founding: "Founding price: $%f a month, locked for %n months."
+    cancel: "Cancel any time. Rides and other costs Mabel arranges are charged at cost. See the [terms of service](/terms)."
+  join:
+    h2: "Try it with your parent"
+    p: "We're starting small, with families in the San Francisco Bay Area. Write to us and a person will answer."
+    subject: "Mabel for my parent"
+    body: "Hi, I'd like to try Mabel with my parent.\n\nThe language they speak:\nThe city they live in:\n\n(Please don't include health details yet.)"
+    texts_h: "Text messages are optional"
+    texts: "You don't have to agree to texts to sign up for Mabel or to use it. Mabel works by phone without them. Anyone who wants texts says so on a [separate consent card](/consent). Texts are replies, reminders, spending approvals and safety alerts, never marketing. Message frequency varies. Message and data rates may apply. Reply STOP to stop, HELP for help."
+    contact_h: "Contact"
+    operator: "Mabel is operated by Youxin Tan, a sole proprietor doing business as Mabel."
+    email: "Email"
+    phone: "Phone"
+  footer:
+    links: "[Privacy policy](/privacy) · [Terms of service](/terms) · [Text message consent](/consent) · [Service agreement](/agreement) · [Crisis protocol](/crisis)"
+    ai: "Mabel is an AI assistant, not a person, and not an emergency service. In an emergency, call 911."
+zh:
+  title: "Mabel：爸妈打个电话就能用的 AI 助理"
+  description: "爸妈用普通话、粤语或英语打个电话就行。Mabel 是 AI 助理，背后有真人：设提醒、接下要办的事，并告诉家人。"
+  other: {label: "English", href: "/", lang: "en"}
+  nav: {call: "听通话", services: "能帮什么", price: "价格", contact: "联系"}
+  hero:
+    h1: ["你在上班。", "妈妈有事。", "她打给 Mabel。"]
+    lead: "Mabel 是 AI 助理。爸妈用普通话、粤语或英语打个电话就行：设提醒，交代要办的事。办到哪一步，家人都看得到。"
+  hero_english_calls:
+    h1: ["妈妈说中文。", "对方说英文。", "Mabel 来打。"]
+    lead: "爸妈用普通话或粤语告诉 Mabel 要办什么。Mabel 用英文打给对方，再把答复告诉爸妈。"
+  start: "给爸妈开通"
+  listen: "听一通示例电话"
+  hero_price: "第一个月免费，之后每月 $%m。爸妈不用学新 app。"
+  backed: "背后有真人。"
+  call:
+    title: "听一通电话"
+    note: "虚构的家庭，电脑合成的声音。Mabel 在电话里的声音不一样。"
+    zh: "普通话"
+    en: "英语"
+    play: "播放"
+    pause: "暂停"
+    seconds: "秒"
+    mabel: "Mabel"
+    mom: "妈妈"
+    transcript: "通话文字"
+  family:
+    h2: "不用再问“这事谁在办”"
+    p: "打完电话，家人就能看到：爸妈要办什么、谁在办、哪件还没办好。把兄弟姐妹也加进来，不用总是你一个人操心。"
+    privacy: "健康方面的细节，给谁看由爸妈决定。"
+    who: "王阿姨"
+    sample: "示例"
+    items:
+      - {state: done, b: "看医生：提醒设好了", s: "星期四早上 8:00"}
+      - {state: wait, b: "续血压药：还没办好", s: "团队在办，明天中午前会有真人打给妈妈。"}
+    people_label: "谁能看到"
+    people: [{i: "你", n: "你"}, {i: "姐", n: "姐姐"}, {i: "弟", n: "弟弟"}]
+    share_h: "家里是不是总靠一个人？"
+    share: "发给兄弟姐妹看看"
+    share_text: "给爸妈看看这个：他们打个电话，办到哪一步我们都看得到。"
+    copied: "链接已复制，贴到家人群里就行。"
+  services:
+    h2: "Mabel 能帮什么"
+    self_h: "Mabel 自己就能做"
+    self:
+      - {b: "提醒", s: "吃药、看医生，或者爸妈想记住的任何事。可以在他们选的时间打电话提醒，早上 8 点到晚上 9 点之间。"}
+      - {b: "服务和福利", s: "查找爸妈可能符合的项目，最终由各机构决定。"}
+      - {b: "安全提醒", s: "爸妈说到紧急情况时，马上告诉家人。"}
+    team_h: "Mabel 记下来，由团队里的真人去办"
+    team:
+      - {b: "预约看病", s: "用英文打电话给诊所，预约或改时间。"}
+      - {b: "配药", s: "续药和其他药房的事。"}
+      - {b: "叫车", s: "先由家人选好付款方式，再在你们定的花费上限内安排。"}
+    after: "办不到的事，Mabel 会直接说。"
+  steps:
+    h2: "怎么开始"
+    online: {b: "网上登记", s: "填一下爸妈说什么话、住在哪里。"}  # first step once signup_url is set
+    items:
+      - {b: "写信给我们", s: "告诉我们爸妈说什么话、住在哪个城市。"}
+      - {b: "一起设好", s: "先让爸妈知道 Mabel 是什么，由他们签[服务协议](/agreement)，并决定谁能看到健康方面的细节。花费上限由你来定。"}
+      - {b: "爸妈打电话", s: "把 Mabel 的号码存进他们的手机。什么电话都行，座机也可以。"}
+    note: "Mabel 的号码只接听已经开通的家庭。"
+  safe:
+    h2: "爸妈先同意，花钱有上限"
+    items:
+      - {b: "先说明自己是 AI", s: "每次通话一开始就说，从不假装真人。"}
+      - {b: "先问再办", s: "Mabel 会把要办的事复述一遍，等爸妈说“对”。"}
+      - {b: "不超过你定的上限", s: "超过的花费，要等你点头。"}
+      - {b: "从不开口要钱", s: "也不要银行卡号或证件号码。有人自称 Mabel 来要，就是假的：挂掉，打给家人。"}
+      - {b: "资料保密", s: "证件号码加密保存，AI 也看不到。我们不出售你们的资料。"}
+      - {b: "随时可查可删", s: "通话会转成文字，可能录音。录音保存 90 天。想看或想删，随时告诉我们。"}
+    links: "[隐私政策](/privacy) · [遇到危急情况，Mabel 怎么做](/crisis)"
+  limits:
+    h2: "Mabel 做不到的事"
+    offices: {b: "自己打电话给诊所和药房", s: "现在还不行，由团队里的真人来打，所以有些事要到第二天才有结果。"}
+    items:
+      - {b: "处理急救", s: "请打 911。爸妈说到紧急情况时，Mabel 会请他们打 911，并通知家人，但不能替他们拨 911。"}
+      - {b: "给医疗、法律或财务建议", s: "Mabel 只帮忙约、问、提醒。决定由爸妈和他们的医生或顾问来做。"}
+      - {b: "听懂所有方言", s: "普通话、粤语和英语可以，台山话不行。"}
+      - {b: "每次都不出错", s: "Mabel 有时会听错，所以会复述一遍，真人也可以接手。"}
+  price:
+    h2: "价格"
+    free: "第一个月免费"
+    then: "之后每月 $%m"
+    founding: "创始价每月 $%f，锁定 %n 个月。"
+    cancel: "随时可以取消。叫车等费用按实际收取。详见[服务条款](/terms)。"
+  join:
+    h2: "陪爸妈一起试试"
+    p: "我们刚起步，先从旧金山湾区的家庭开始。写信给我们，会有真人回复。"
+    subject: "想给爸妈开通 Mabel"
+    body: "你好，我想给爸妈试试 Mabel。\n\n爸妈说什么话：\n住在哪个城市：\n\n（先不用写健康方面的情况。）"
+    texts_h: "短信是可选的"
+    texts: "不同意接收短信，也可以开通和使用 Mabel，打电话就能用。想收短信的人，在[单独的同意卡](/consent)上另外选择。短信只包括回复、提醒、花费批准和安全提醒，不发营销信息。短信数量不固定，可能产生短信和流量费用。回复 STOP 停止，回复 HELP 获取帮助。"
+    contact_h: "联系我们"
+    operator: "Mabel 由 Youxin Tan（个人经营者）以 Mabel 之名运营。"
+    email: "邮箱"
+    phone: "电话"
+  footer:
+    links: "[隐私政策](/privacy) · [服务条款](/terms) · [短信同意卡](/consent) · [服务协议](/agreement) · [危机处理流程](/crisis)"
+    ai: "Mabel 是 AI 助理，不是真人，也不是急救服务。遇到紧急情况请打 911。"

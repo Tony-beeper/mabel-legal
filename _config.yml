@@ -1,2 +1,14 @@
 title: Mabel
 description: An AI assistant that helps older adults and their families with everyday errands, by phone and text
+
+# Home page settings.
+# Prices also appear in terms.md and agreement.md: change them there too.
+price_month: 35
+price_founding: 25
+founding_months: 12
+# Where "Set up for a parent" goes. Empty: an email to contact_email.
+signup_url: ""
+contact_email: mabelaiinc@gmail.com
+# Turn on only when Mabel itself calls offices in English and tells the parent the result in their language.
+# It swaps the first screen and drops the "doesn't call offices by itself yet" line.
+english_calls_live: false

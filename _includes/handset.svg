@@ -1,0 +1,11 @@
+<svg class="handset" viewBox="20 0 560 330" aria-hidden="true" focusable="false">
+<g transform="rotate(-24 300 160)">
+<path d="M112 206C120 92 205 58 300 58s180 34 188 148" fill="none" stroke="#B84A36" stroke-width="66"/>
+<path d="M112 196C120 84 205 50 300 50s180 34 188 146" fill="none" stroke="#D9604A" stroke-width="58"/>
+<path d="M132 132C158 66 232 40 300 40s110 12 142 42" fill="none" stroke="#F2927D" stroke-width="9" stroke-linecap="round"/>
+<path d="M62 176h104a16 16 0 0 1 16 16v38c0 34-30 50-68 50s-68-16-68-50v-38a16 16 0 0 1 16-16z" fill="#D9604A"/>
+<path d="M46 222v8c0 34 30 50 68 50s68-16 68-50v-8c0 34-30 46-68 46s-68-12-68-46z" fill="#A83F2D"/>
+<path d="M434 176h104a16 16 0 0 1 16 16v38c0 34-30 50-68 50s-68-16-68-50v-38a16 16 0 0 1 16-16z" fill="#D9604A"/>
+<path d="M418 222v8c0 34 30 50 68 50s68-16 68-50v-8c0 34-30 46-68 46s-68-12-68-46z" fill="#A83F2D"/>
+<path d="M66 190h60M438 190h60" stroke="#F2927D" stroke-width="8" stroke-linecap="round"/>
+</g></svg>
