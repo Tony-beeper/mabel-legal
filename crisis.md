@@ -1,5 +1,6 @@
 ---
 title: "Mabel crisis protocol"
+layout: default
 ---
 
 # Mabel crisis protocol / 危机处理流程 / 危機處理流程

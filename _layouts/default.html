@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" %}Mabel: everyday errands for older adults, by phone and text{% else %}{{ page.title }}{% endif %}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="{{ '/' | relative_url }}">Mabel</a>
+  <nav>
+    <a href="{{ '/#services' | relative_url }}">Services</a>
+    <a href="{{ '/#price' | relative_url }}">Price</a>
+    <a href="{{ '/consent' | relative_url }}">Text messages</a>
+    <a href="{{ '/#contact' | relative_url }}">Contact</a>
+  </nav>
+</div></header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer><div class="wrap">
+  <p>Mabel is operated by Youxin Tan, a sole proprietor doing business as Mabel.<br>
+  <a href="mailto:mabelaiinc@gmail.com">mabelaiinc@gmail.com</a> · <a href="tel:+15108518593">+1 510-851-8593</a></p>
+  <p><a href="{{ '/privacy' | relative_url }}">Privacy policy</a> · <a href="{{ '/terms' | relative_url }}">Terms of service</a> ·
+  <a href="{{ '/consent' | relative_url }}">Text message consent</a> · <a href="{{ '/agreement' | relative_url }}">Service agreement</a> ·
+  <a href="{{ '/crisis' | relative_url }}">Crisis protocol</a></p>
+  <p>Mabel is an AI assistant, not a person, and not an emergency service. In an emergency, call 911.</p>
+</div></footer>
+</body>
+</html>
