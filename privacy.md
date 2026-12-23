@@ -1,10 +1,11 @@
 ---
 title: "Mabel privacy policy / 隐私政策 / 私隱政策"
+layout: default
 ---
 
 # Mabel privacy policy
 
-Last updated December 9, 2026. Mabel is operated by Youxin Tan, a sole proprietor. Contact: mabelaiinc@gmail.com, +1 510-851-8593.
+Last updated December 23, 2026. Mabel is operated by Youxin Tan, a sole proprietor. Contact: mabelaiinc@gmail.com, +1 510-851-8593.
 
 Mabel is an AI assistant that helps older adults and their families with everyday errands, by phone and text.
 
@@ -34,7 +35,9 @@ Mabel is an AI assistant that helps older adults and their families with everyda
 **Recording.** Calls with Mabel and calls Mabel makes for you may be recorded and transcribed. Mabel tells everyone it
 calls that the call may be recorded. Recordings are kept 90 days, then deleted, unless needed to resolve a problem.
 
-**Texts.** We text only people who agreed to it. Message and data rates may apply. Reply STOP to stop texts, STOP
+**Texts.** Texts are optional, and we text only people who agreed to it. We don't sell or share mobile phone numbers,
+or text message opt-in data and consent, with third parties or affiliates for marketing or promotional purposes.
+Message frequency varies. Message and data rates may apply. Reply STOP to stop texts, STOP
 REMINDERS to stop reminders, HELP for help.
 
 **AI.** Mabel is an AI assistant, not a person, and it says so. It can make mistakes; a person on our team can take
@@ -54,7 +57,7 @@ the law requires longer. You can ask to see, correct or delete your information 
 
 ## 中文（简体）
 
-最后更新：2026年12月9日。Mabel 由 Youxin Tan（个人经营者）运营。联系方式：mabelaiinc@gmail.com，+1 510-851-8593。
+最后更新：2026年12月23日。Mabel 由 Youxin Tan（个人经营者）运营。联系方式：mabelaiinc@gmail.com，+1 510-851-8593。
 
 Mabel 是一个人工智能（AI）助理，通过电话和短信帮助长者和家人处理日常事务。
 
@@ -78,7 +81,7 @@ Mabel 是一个人工智能（AI）助理，通过电话和短信帮助长者和
 
 **录音。** 您与 Mabel 的通话，以及 Mabel 替您打的电话，可能会被录音并转成文字。Mabel 打电话时会告知对方可能录音。录音保存 90 天后删除，除非解决问题需要。
 
-**短信。** 我们只给同意接收的人发短信。可能产生短信和流量费用。回复 STOP 停止短信，回复 STOP REMINDERS 停止提醒，回复 HELP 获取帮助。
+**短信。** 短信是可选的，我们只给同意接收的人发短信。我们不会为营销或推广目的，向第三方或关联公司出售或分享手机号码、短信同意资料和同意记录。短信数量不固定。可能产生短信和流量费用。回复 STOP 停止短信，回复 STOP REMINDERS 停止提醒，回复 HELP 获取帮助。
 
 **AI。** Mabel 是 AI 助理，不是真人，并会说明这一点。可能会出错；团队中的真人可以接手。
 
@@ -94,7 +97,7 @@ Mabel 是一个人工智能（AI）助理，通过电话和短信帮助长者和
 
 ## 中文（繁體）
 
-最後更新：2026年12月9日。Mabel 由 Youxin Tan（個人經營者）營運。聯絡方式：mabelaiinc@gmail.com，+1 510-851-8593。
+最後更新：2026年12月23日。Mabel 由 Youxin Tan（個人經營者）營運。聯絡方式：mabelaiinc@gmail.com，+1 510-851-8593。
 
 Mabel 是一個人工智能（AI）助理，通過電話和短訊幫助長者和家人處理日常事務。
 
@@ -118,7 +121,7 @@ Mabel 是一個人工智能（AI）助理，通過電話和短訊幫助長者和
 
 **錄音。** 您與 Mabel 的通話，以及 Mabel 替您打的電話，可能會被錄音並轉成文字。Mabel 打電話時會告知對方可能錄音。錄音保存 90 天後刪除，除非解決問題需要。
 
-**短訊。** 我們只給同意接收的人發短訊。可能產生短訊和流量費用。回復 STOP 停止短訊，回復 STOP REMINDERS 停止提醒，回復 HELP 獲取幫助。
+**短訊。** 短訊是可選的，我們只給同意接收的人發短訊。我們不會為營銷或推廣目的，向第三方或關聯公司出售或分享手機號碼、短訊同意資料和同意記錄。短訊數量不固定。可能產生短訊和流量費用。回復 STOP 停止短訊，回復 STOP REMINDERS 停止提醒，回復 HELP 獲取幫助。
 
 **AI。** Mabel 是 AI 助理，不是真人，並會說明這一點。可能會出錯；團隊中的真人可以接手。
 

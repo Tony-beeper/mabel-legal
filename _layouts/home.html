@@ -1,0 +1,149 @@
+{%- assign t = site.data.home[page.lang] -%}
+{%- if site.english_calls_live %}{% assign hero = t.hero_english_calls %}{% else %}{% assign hero = t.hero %}{% endif -%}
+{%- capture mail -%}mailto:{{ site.contact_email }}?subject={{ t.join.subject | url_encode | replace: '+', '%20' }}&amp;body={{ t.join.body | url_encode | replace: '+', '%20' }}{%- endcapture -%}
+{%- if site.signup_url != "" and site.signup_url %}{% assign start = site.signup_url %}{% else %}{% assign start = mail %}{% endif -%}
+{%- assign order = "zh,en" | split: "," -%}
+<!doctype html>
+<html lang="{% if page.lang == 'zh' %}zh-Hans{% else %}en{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.title }}</title>
+<meta name="description" content="{{ t.description }}">
+<meta name="theme-color" content="#0B5C55">
+<link rel="canonical" href="{{ page.url | remove: '.html' | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+<link rel="alternate" hreflang="zh-Hans" href="{{ '/zh' | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ t.title }}">
+<meta property="og:description" content="{{ t.description }}">
+<meta property="og:url" content="{{ page.url | remove: '.html' | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/home/share-' | append: page.lang | append: '.png' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/home/icon.svg' | relative_url }}">
+<link rel="preload" href="{{ '/assets/home/gabarito.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/home/home.css' | relative_url }}">
+</head>
+<body>
+<header class="hero">
+  <nav class="top wrap">
+    <a class="brand" href="{% if page.lang == 'zh' %}{{ '/zh' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">Mabel</a>
+    <span class="links"><a href="#services">{{ t.nav.services }}</a><a href="#price">{{ t.nav.price }}</a><a href="#contact">{{ t.nav.contact }}</a></span>
+    <a class="lang" href="{{ t.other.href | relative_url }}" lang="{{ t.other.lang }}" hreflang="{{ t.other.lang }}">{{ t.other.label }}</a>
+  </nav>
+  {% include cord.svg %}
+  <div class="wrap split">
+    <div class="say">
+      <h1>{% for line in hero.h1 %}<span>{{ line }}</span> {% endfor %}</h1>
+      <p class="lead">{{ hero.lead }}</p>
+      <p class="acts"><a class="btn" href="{{ start }}">{{ t.start }}</a> <a class="ghost" href="#call">{{ t.listen }}</a></p>
+      <p class="small">{{ t.backed }}{% if page.lang == 'en' %}&#32;{% endif %}{{ t.hero_price | replace: '%m', site.price_month }}</p>
+    </div>
+    <div class="phone">
+      {% include handset.svg %}
+      <section class="call" id="call" aria-labelledby="call-h">
+        <h2 id="call-h">{{ t.call.title }}</h2>
+        <p class="pick" role="group" aria-label="{{ t.call.title }}">
+          {%- for c in order %}<button type="button" data-call="{{ c }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ t.call[c] }}</button>{% endfor -%}
+        </p>
+        {% for c in order %}{% assign call = site.data.call[c] %}
+        <div class="one" id="call-{{ c }}"{% unless forloop.first %} hidden{% endunless %}>
+          <button type="button" class="play" data-play="{{ t.call.play }}" data-pause="{{ t.call.pause }}"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg><span>{{ t.call.play }}</span><small>{{ call.seconds }} {{ t.call.seconds }}</small></button>
+          <audio preload="none" src="{{ '/assets/home/' | append: call.file | relative_url }}"></audio>
+          <ol tabindex="0" aria-label="{{ t.call.transcript }}">
+            {%- for l in call.lines %}
+            <li class="{{ l.who }}" data-t="{{ l.t }}"><b>{{ t.call[l.who] }}</b>
+              {%- if c == page.lang %}<p>{{ l[c] }}</p>{% else %}<p>{{ l[page.lang] }}</p><p class="said" lang="{% if c == 'zh' %}zh-Hans{% else %}en{% endif %}">{{ l[c] }}</p>{% endif %}</li>
+            {%- endfor %}
+          </ol>
+        </div>
+        {% endfor %}
+        <p class="note">{{ t.call.note }}</p>
+      </section>
+    </div>
+  </div>
+</header>
+<main>
+<section class="butter">
+  <div class="wrap split">
+    <div>
+      <h2>{{ t.family.h2 }}</h2>
+      <p class="lead">{{ t.family.p }}</p>
+      <p><strong>{{ t.family.privacy }}</strong></p>
+      <p class="ask">{{ t.family.share_h }}</p>
+      <p><button type="button" class="btn dark" id="share" data-text="{{ t.family.share_text }}" data-done="{{ t.family.copied }}">{{ t.family.share }}</button></p>
+      <p id="shared" role="status"></p>
+    </div>
+    <div class="board">
+      <p class="who"><strong>{{ t.family.who }}</strong><span>{{ t.family.sample }}</span></p>
+      <ul>{% for i in t.family.items %}
+        <li class="{{ i.state }}"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">{% if i.state == "done" %}<circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.4 3.4L17 9"/>{% else %}<circle cx="12" cy="12" r="10"/><path d="M12 6.5V12l3.6 2.2"/>{% endif %}</svg><div><strong>{{ i.b }}</strong><span>{{ i.s }}</span></div></li>{% endfor %}
+      </ul>
+      <p class="see">{{ t.family.people_label }}</p>
+      <ul class="people">{% for p in t.family.people %}<li><i aria-hidden="true">{{ p.i }}</i>{{ p.n }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+<section class="paper" id="services">
+  <div class="wrap">
+    <h2>{{ t.services.h2 }}</h2>
+    <div class="split top-align">
+      <div><h3>{{ t.services.self_h }}</h3><dl>{% for i in t.services.self %}<div><dt>{{ i.b }}</dt><dd>{{ i.s }}</dd></div>{% endfor %}</dl></div>
+      <div><h3>{{ t.services.team_h }}</h3><dl>{% for i in t.services.team %}<div><dt>{{ i.b }}</dt><dd>{{ i.s }}</dd></div>{% endfor %}</dl></div>
+    </div>
+    <p class="after">{{ t.services.after }}</p>
+  </div>
+</section>
+<section class="white" id="how">
+  <div class="wrap">
+    <h2>{{ t.steps.h2 }}</h2>
+    <ol class="steps">{% for step in t.steps.items %}{% assign i = step %}{% if forloop.first and start == site.signup_url %}{% assign i = t.steps.online %}{% endif %}<li><h3>{{ i.b }}</h3><p>{% include md.html t=i.s %}</p></li>{% endfor %}</ol>
+    <p>{{ t.steps.note }}</p>
+  </div>
+</section>
+<section class="teal" id="safety">
+  <div class="wrap">
+    <h2>{{ t.safe.h2 }}</h2>
+    <dl class="grid">{% for i in t.safe.items %}<div><dt>{{ i.b }}</dt><dd>{{ i.s }}</dd></div>{% endfor %}</dl>
+    <p>{% include md.html t=t.safe.links %}</p>
+  </div>
+</section>
+<section class="paper" id="limits">
+  <div class="wrap narrow-head">
+    <h2>{{ t.limits.h2 }}</h2>
+    <dl>{% unless site.english_calls_live %}<div><dt>{{ t.limits.offices.b }}</dt><dd>{{ t.limits.offices.s }}</dd></div>{% endunless %}{% for i in t.limits.items %}<div><dt>{{ i.b }}</dt><dd>{{ i.s }}</dd></div>{% endfor %}</dl>
+  </div>
+</section>
+<section class="butter" id="price">
+  <div class="wrap split">
+    <div><h2>{{ t.price.h2 }}</h2><p class="big">{{ t.price.free }}<span>{{ t.price.then | replace: '%m', site.price_month }}</span></p></div>
+    <div><p class="lead">{{ t.price.founding | replace: '%f', site.price_founding | replace: '%n', site.founding_months }}</p>
+    <p>{% include md.html t=t.price.cancel %}</p>
+    <p><a class="btn dark" href="{{ start }}">{{ t.start }}</a></p></div>
+  </div>
+</section>
+<section class="teal" id="contact">
+  <div class="wrap split top-align">
+    <div>
+      <h2>{{ t.join.h2 }}</h2>
+      <p class="lead">{{ t.join.p }}</p>
+      <p><a class="btn" href="{{ start }}">{{ t.start }}</a></p>
+      <h3>{{ t.join.contact_h }}</h3>
+      <p>{{ t.join.email }}{% if page.lang == 'zh' %}：{% else %}: {% endif %}<a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a><br>
+      {{ t.join.phone }}{% if page.lang == 'zh' %}：{% else %}: {% endif %}<a href="tel:+15108518593">+1 510-851-8593</a></p>
+      <p>{{ t.join.operator }}</p>
+    </div>
+    <div class="texts" id="texts">
+      <h3>{{ t.join.texts_h }}</h3>
+      <p>{% include md.html t=t.join.texts %}</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <p>{{ t.footer.ai }}</p>
+  <p>{% include md.html t=t.footer.links %}</p>
+</div></footer>
+<script src="{{ '/assets/home/home.js' | relative_url }}" defer></script>
+</body>
+</html>

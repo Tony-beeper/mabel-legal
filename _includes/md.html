@@ -1,0 +1,1 @@
+{%- assign root = '/' | relative_url -%}{%- assign link = '](' | append: root -%}{{ include.t | replace: '](/', link | markdownify | remove: '<p>' | remove: '</p>' | strip -}}
