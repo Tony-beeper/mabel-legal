@@ -86,7 +86,7 @@ footer{background:var(--deep);color:var(--mint);padding:36px 0 28px;font-size:1.
 .hero .split{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:48px}
 .say{padding-top:72px}h1{font-size:clamp(3.4rem,5.9vw,5.1rem)}
 .handset{width:78%;max-width:none;margin:0 0 -64px 5%}
-.hero{padding-bottom:72px}.cord{width:62%;bottom:22px}
+.hero{padding-bottom:72px}.cord{width:56%;bottom:40px}
 .one ol{max-height:300px}
 .board{padding:32px}
 .steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
