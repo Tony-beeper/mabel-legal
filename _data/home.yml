@@ -51,7 +51,6 @@ en:
     team:
       - {b: "Appointments", s: "Calling the doctor's office in English to book or change a visit."}
       - {b: "Prescriptions", s: "Refills and other pharmacy errands."}
-      - {b: "Rides", s: "Arranged within the spending limit your family sets, once you've chosen how rides are paid."}
     after: "If something can't be done, Mabel says so."
   steps:
     h2: "How to start"
@@ -84,7 +83,7 @@ en:
     free: "First month free"
     then: "then $%m a month"
     founding: "Founding price: $%f a month, locked for %n months."
-    cancel: "Cancel any time. Rides and other costs Mabel arranges are charged at cost. See the [terms of service](/terms)."
+    cancel: "Cancel any time. Any costs Mabel arranges for you are charged at cost. See the [terms of service](/terms)."
   join:
     h2: "Try it with your parent"
     p: "We're starting small, with families in the San Francisco Bay Area. Write to us and a person will answer."
@@ -151,7 +150,6 @@ zh:
     team:
       - {b: "预约看病", s: "用英文打电话给诊所，预约或改时间。"}
       - {b: "配药", s: "续药和其他药房的事。"}
-      - {b: "叫车", s: "先由家人选好付款方式，再在你们定的花费上限内安排。"}
     after: "办不到的事，Mabel 会直接说。"
   steps:
     h2: "怎么开始"
@@ -184,7 +182,7 @@ zh:
     free: "第一个月免费"
     then: "之后每月 $%m"
     founding: "创始价每月 $%f，锁定 %n 个月。"
-    cancel: "随时可以取消。叫车等费用按实际收取。详见[服务条款](/terms)。"
+    cancel: "随时可以取消。代办产生的费用按实际收取。详见[服务条款](/terms)。"
   join:
     h2: "陪爸妈一起试试"
     p: "我们刚起步，先从旧金山湾区的家庭开始。写信给我们，会有真人回复。"
